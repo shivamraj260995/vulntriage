@@ -8,4 +8,5 @@ A lightweight, hybrid vulnerability triage CLI that separates **deterministic ri
 **Run it with local AI summary (requires Ollama + `qwen2.5:3b`):**
 `python triage_ai.py --prev samples\prev_c.csv --curr samples\curr_c.csv --feeds samples\feeds_c.json --rules samples\rules_c.json --json-out report_c.json --ai-summary --model qwen2.5:3b`
 
-📄 **White Paper:** [Read the full architecture & evaluation write-up (`vulntriage_whitepaper.pdf`)](./vulntriage_whitepaper.pdf)
+📄 **White Paper:** [Read the full architecture & evaluation write-up (`Hybrid Deterministic Vulnerability Triage White Paper.pdf`)](./Hybrid%20Deterministic%20Vulnerability%20Triage%20White%20Paper.pdf)
+
