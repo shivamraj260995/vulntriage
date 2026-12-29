@@ -1,0 +1,5 @@
+cve,component,severity,cvss
+CVE-2023-44487,nghttp2,HIGH,7.5
+CVE-2024-99999,legacy_agent,HIGH,8.1
+CVE-2025-11111,openssl,CRITICAL,9.3
+CVE-2025-22222,curl,MEDIUM,5.3

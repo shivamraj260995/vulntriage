@@ -1,0 +1,7 @@
+{
+  "sbom": ["openssl", "nghttp2", "curl"],
+  "reachability": {
+    "openssl": "loaded_exposed",
+    "curl": "not_loaded"
+  }
+}

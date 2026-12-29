@@ -1,0 +1,5 @@
+{ 
+ "sbom": ["openssl", "nghttp2", "xz", "libwebp", "curl"], 
+ "reachability": {"xz": "not_loaded", "libwebp": "loaded_exposed", "curl": 
+"loaded_internal", "openssl": "loaded_exposed"} 
+}

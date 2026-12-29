@@ -1,0 +1,9 @@
+{
+  "sbom": ["openssl", "nghttp2", "xz", "libwebp", "runc", "openssh"],
+  "reachability": {
+    "xz": "not_loaded",
+    "libwebp": "loaded_exposed",
+    "runc": "loaded_internal",
+    "openssh": "loaded_exposed"
+  }
+}

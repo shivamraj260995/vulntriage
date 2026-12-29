@@ -1,0 +1,4 @@
+cve,component,severity,cvss,status
+CVE-2023-44487,nghttp2,HIGH,7.5,false_positive
+CVE-2022-0778,openssl,HIGH,7.5,fixed
+CVE-2021-3449,openssl,MEDIUM,5.9,accepted_risk

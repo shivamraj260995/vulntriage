@@ -1,0 +1,6 @@
+cve,component,severity,cvss
+CVE-2023-44487,nghttp2,HIGH,7.5
+CVE-2024-3094,xz,CRITICAL,10.0
+CVE-2023-4863,libwebp,HIGH,8.8
+CVE-2024-21626,runc,HIGH,8.6
+CVE-2024-6387,openssh,HIGH,8.1
